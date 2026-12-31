@@ -38,11 +38,49 @@ Tominal 是 [Termux](https://github.com/termux/termux-app) 的非官方 Fork。�
 - **反馈中心** — 问题报告 / 功能建议 / 一般反馈 / 快速反馈模板，自动填充版本与设备信息，一键复制到 GitHub 提交；不收集敏感标识，不自动上传日志
 - **Material You** — 全应用 Monet 动态配色，深浅色自适应，中文界面
 
-## 安装
+## 下载与安装
 
-1. 从 [Releases](https://github.com/TomCash008/Tominal/releases) 下载最新 APK（仅 arm64）
-2. 包名为 `com.termux`，与原版 Termux **不能共存**；如已安装原版，请先备份 `~/` 数据并卸载原版
-3. 首次启动有中文引导向导，可勾选预装常用包（git / python / vim / curl / zsh 等），也可跳过
+<div align="center">
+
+### [⬇️ 下载 Tominal v0.7.17 预览版 APK](https://github.com/TomCash008/Tominal/releases/tag/v0.7.17-preview)
+
+</div>
+
+> ⚠️ **下载前必读**：包名目前仍为 `com.termux`，**不能与原版 Termux 共存**。如果你的手机里已经装了原版 Termux，直接安装 Tominal 会提示包冲突 / 签名不一致而安装失败。请先备份原版的 `~/` 数据，卸载原版 Termux 后再安装 Tominal。
+
+1. 从上方链接或 [Releases](https://github.com/TomCash008/Tominal/releases) 下载最新 APK（仅 arm64）
+2. 如已安装原版 Termux，先备份 `~/` 数据并卸载原版（原因见上方提示）
+3. 安装后首次启动有中文引导向导，可勾选预装常用包（git / python / vim / curl / zsh 等），也可跳过，之后在包商店里再装
+
+## 常见问题（FAQ）
+
+### 安装失败 / 提示包冲突、签名不一致
+
+最常见原因是手机里已有原版 Termux：两者包名同为 `com.termux`，签名不同，系统拒绝覆盖安装。先备份原版 `~/` 数据，卸载原版后再装 Tominal。其他原因：APK 下载不完整（重新下载）、系统禁止安装未知来源应用（在系统设置里允许浏览器 / 文件管理器安装应用）。
+
+### 能和原版 Termux 共存吗？
+
+目前不能。包名和 bootstrap 路径沿用原版，这是预览版的已知限制；改包名在规划中，但在完成前请二选一。
+
+### 卸载原版 Termux，数据会丢吗？
+
+会。卸载会删除原版的 `~/` 和已装的包。请先在原版里把重要文件复制到 `/sdcard/`（手机存储），装好 Tominal 后再拷回来。
+
+### 首次启动环境初始化很慢 / 卡住怎么办？
+
+首次启动要解压 bootstrap 并（如果你勾选了）预装常用包，需要一些时间和网络。建议连 Wi-Fi、保持应用在前台、不要中途强杀；如果长时间无进展，先检查网络和剩余存储空间，重启应用再试。初始化失败不会损坏系统，删掉应用数据重来即可（会清空 Tominal 自己的 `~/`，重要文件请先备份到 `/sdcard/`）。
+
+### 预装包没装上 / pkg 命令报错？
+
+多半是网络问题（软件源在海外）。换个网络或开代理后，在包商店里重新安装，或在终端执行 `pkg update` 再重试。
+
+### 我的手机能装吗？
+
+需要 arm64 处理器（近几年的安卓手机基本都是）。x86 模拟器和 32 位设备暂不支持。
+
+### 遇到其他问题？
+
+用应用内「反馈与支持」生成模板一键复制到 [GitHub Issues](https://github.com/TomCash008/Tominal/issues)，模板会自动带上版本与设备信息，方便定位。
 
 ## 反馈
 
