@@ -16,7 +16,7 @@ Tominal 是 [Termux](https://github.com/termux/termux-app) 的非官方 Fork。�
 
 > **本软件由 Muse（Meta AI 个人智能体）辅助开发，Tom 负责产品设计与代码安全审查，无恶意行为。**
 
-> ⚠️ **预览版说明**：当前为 v0.7.17 预览版，功能仍在快速迭代中，可能存在 Bug。建议先备份重要数据再安装；遇到问题欢迎通过应用内「反馈与支持」或 [GitHub Issues](https://github.com/TomCash008/Tominal/issues) 反馈。
+> ⚠️ **预览版说明**：当前为 v0.7.18 预览版，功能仍在快速迭代中，可能存在 Bug。建议先备份重要数据再安装；遇到问题欢迎通过应用内「反馈与支持」或 [GitHub Issues](https://github.com/TomCash008/Tominal/issues) 反馈。
 
 ## 截图
 
@@ -42,7 +42,7 @@ Tominal 是 [Termux](https://github.com/termux/termux-app) 的非官方 Fork。�
 
 <div align="center">
 
-### [⬇️ 下载 Tominal v0.7.17 预览版 APK](https://github.com/TomCash008/Tominal/releases/tag/v0.7.17-preview)
+### [⬇️ 下载 Tominal v0.7.18 预览版 APK](https://github.com/TomCash008/Tominal/releases/tag/v0.7.18-preview)
 
 </div>
 
